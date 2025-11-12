@@ -1,0 +1,10 @@
+diff --git a/lib/BUILD b/lib/BUILD
+index 3d48919..05f915a 100644
+--- a/lib/BUILD
++++ b/lib/BUILD
+@@ -138,0 +138,1 @@ cc_library(
++    include_prefix = "third_party/jpegxl/lib/include",
+@@ -175,0 +176,1 @@ cc_library(
++    include_prefix = "third_party/jpegxl/lib/include",
+@@ -229,0 +231,1 @@ cc_library(
++    include_prefix = "third_party/jpegxl/lib/include",

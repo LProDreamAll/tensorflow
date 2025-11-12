@@ -1,0 +1,2110 @@
+diff --git a/lib/include/jxl/cms.h b/lib/include/jxl/cms.h
+index 6616a26..934abec 100644
+--- a/lib/include/jxl/cms.h
++++ b/lib/include/jxl/cms.h
+@@ -11,2 +11,2 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/jxl_cms_export.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/jxl_cms_export.h"
+diff --git a/lib/include/jxl/cms_interface.h b/lib/include/jxl/cms_interface.h
+index 137fb42..25106a2 100644
+--- a/lib/include/jxl/cms_interface.h
++++ b/lib/include/jxl/cms_interface.h
+@@ -21,2 +21,2 @@
+-#include <jxl/color_encoding.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/include/jxl/codestream_header.h b/lib/include/jxl/codestream_header.h
+index 513c92f..353b3a4 100644
+--- a/lib/include/jxl/codestream_header.h
++++ b/lib/include/jxl/codestream_header.h
+@@ -18 +18 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/include/jxl/compressed_icc.h b/lib/include/jxl/compressed_icc.h
+index 1023279..30eaf1a 100644
+--- a/lib/include/jxl/compressed_icc.h
++++ b/lib/include/jxl/compressed_icc.h
+@@ -16,3 +16,3 @@
+-#include <jxl/jxl_export.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/jxl_export.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/include/jxl/decode.h b/lib/include/jxl/decode.h
+index 69c0024..c34909c 100644
+--- a/lib/include/jxl/decode.h
++++ b/lib/include/jxl/decode.h
+@@ -16,8 +16,8 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/codestream_header.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/jxl_export.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
+-#include <jxl/types.h>
+-#include <jxl/version.h>  // TODO(eustas): remove before v1.0
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/jxl_export.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
++#include "lib/include/jxl/types.h"
++#include "lib/include/jxl/version.h"  // TODO(eustas): remove before v1.0
+diff --git a/lib/include/jxl/decode_cxx.h b/lib/include/jxl/decode_cxx.h
+index 6089538..638dc76 100644
+--- a/lib/include/jxl/decode_cxx.h
++++ b/lib/include/jxl/decode_cxx.h
+@@ -18,2 +18,2 @@
+-#include <jxl/decode.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/include/jxl/encode.h b/lib/include/jxl/encode.h
+index 633a98e..451e7b6 100644
+--- a/lib/include/jxl/encode.h
++++ b/lib/include/jxl/encode.h
+@@ -16,9 +16,9 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/codestream_header.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/jxl_export.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
+-#include <jxl/stats.h>
+-#include <jxl/types.h>
+-#include <jxl/version.h>  // TODO(eustas): remove before v1.0
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/jxl_export.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
++#include "lib/include/jxl/stats.h"
++#include "lib/include/jxl/types.h"
++#include "lib/include/jxl/version.h"  // TODO(eustas): remove before v1.0
+diff --git a/lib/include/jxl/encode_cxx.h b/lib/include/jxl/encode_cxx.h
+index 8e55235..9124cd4 100644
+--- a/lib/include/jxl/encode_cxx.h
++++ b/lib/include/jxl/encode_cxx.h
+@@ -18,2 +18,2 @@
+-#include <jxl/encode.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/include/jxl/gain_map.h b/lib/include/jxl/gain_map.h
+index e1b314b..0f3ddf2 100644
+--- a/lib/include/jxl/gain_map.h
++++ b/lib/include/jxl/gain_map.h
+@@ -16,3 +16,3 @@
+-#include <jxl/color_encoding.h>
+-#include <jxl/jxl_export.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/jxl_export.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/include/jxl/resizable_parallel_runner.h b/lib/include/jxl/resizable_parallel_runner.h
+index b0bf680..d909933 100644
+--- a/lib/include/jxl/resizable_parallel_runner.h
++++ b/lib/include/jxl/resizable_parallel_runner.h
+@@ -33,3 +33,3 @@
+-#include <jxl/jxl_threads_export.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
++#include "lib/include/jxl/jxl_threads_export.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
+diff --git a/lib/include/jxl/resizable_parallel_runner_cxx.h b/lib/include/jxl/resizable_parallel_runner_cxx.h
+index 344c96c..4d8630b 100644
+--- a/lib/include/jxl/resizable_parallel_runner_cxx.h
++++ b/lib/include/jxl/resizable_parallel_runner_cxx.h
+@@ -19,2 +19,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/resizable_parallel_runner.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/resizable_parallel_runner.h"
+diff --git a/lib/include/jxl/stats.h b/lib/include/jxl/stats.h
+index 35930b4..0720df7 100644
+--- a/lib/include/jxl/stats.h
++++ b/lib/include/jxl/stats.h
+@@ -16 +16 @@
+-#include <jxl/jxl_export.h>
++#include "lib/include/jxl/jxl_export.h"
+diff --git a/lib/include/jxl/thread_parallel_runner.h b/lib/include/jxl/thread_parallel_runner.h
+index fbfe9e2..78ab96e 100644
+--- a/lib/include/jxl/thread_parallel_runner.h
++++ b/lib/include/jxl/thread_parallel_runner.h
+@@ -33,3 +33,3 @@
+-#include <jxl/jxl_threads_export.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
++#include "lib/include/jxl/jxl_threads_export.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
+diff --git a/lib/include/jxl/thread_parallel_runner_cxx.h b/lib/include/jxl/thread_parallel_runner_cxx.h
+index 7f35ca0..55a2679 100644
+--- a/lib/include/jxl/thread_parallel_runner_cxx.h
++++ b/lib/include/jxl/thread_parallel_runner_cxx.h
+@@ -18,2 +18,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/thread_parallel_runner.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/thread_parallel_runner.h"
+diff --git a/lib/jxl/ac_strategy.cc b/lib/jxl/ac_strategy.cc
+index 69e8ae6..396a519 100644
+--- a/lib/jxl/ac_strategy.cc
++++ b/lib/jxl/ac_strategy.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/ac_strategy.h b/lib/jxl/ac_strategy.h
+index 8c3191c..6f28670 100644
+--- a/lib/jxl/ac_strategy.h
++++ b/lib/jxl/ac_strategy.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -13 +13 @@
+-#include <hwy/base.h>  // kMaxVectorSize
++#include "third_party/highway/hwy/base.h"  // kMaxVectorSize
+diff --git a/lib/jxl/ac_strategy_test.cc b/lib/jxl/ac_strategy_test.cc
+index e6405fc..f5fd53b 100644
+--- a/lib/jxl/ac_strategy_test.cc
++++ b/lib/jxl/ac_strategy_test.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -12,2 +12,2 @@
+-#include <hwy/base.h>  // HWY_ALIGN_MAX
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/base.h"  // HWY_ALIGN_MAX
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/ans_common.h b/lib/jxl/ans_common.h
+index 2089702..13ed530 100644
+--- a/lib/jxl/ans_common.h
++++ b/lib/jxl/ans_common.h
+@@ -13,2 +13,2 @@
+-#include <hwy/base.h>
+-#include <hwy/cache_control.h>  // Prefetch
++#include "third_party/highway/hwy/base.h"
++#include "third_party/highway/hwy/cache_control.h"  // Prefetch
+diff --git a/lib/jxl/ans_test.cc b/lib/jxl/ans_test.cc
+index 8bed988..318fd0e 100644
+--- a/lib/jxl/ans_test.cc
++++ b/lib/jxl/ans_test.cc
+@@ -6 +6 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/base/byte_order.h b/lib/jxl/base/byte_order.h
+index cf8d7db..e916d88 100644
+--- a/lib/jxl/base/byte_order.h
++++ b/lib/jxl/base/byte_order.h
+@@ -9 +9 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/base/data_parallel.h b/lib/jxl/base/data_parallel.h
+index e39f46c..5bac112 100644
+--- a/lib/jxl/base/data_parallel.h
++++ b/lib/jxl/base/data_parallel.h
+@@ -12 +12 @@
+-#include <jxl/parallel_runner.h>
++#include "lib/include/jxl/parallel_runner.h"
+diff --git a/lib/jxl/base/exif.h b/lib/jxl/base/exif.h
+index acaa1a1..d57e65d 100644
+--- a/lib/jxl/base/exif.h
++++ b/lib/jxl/base/exif.h
+@@ -12 +12 @@
+-#include <jxl/codestream_header.h>
++#include "lib/include/jxl/codestream_header.h"
+diff --git a/lib/jxl/base/fast_math-inl.h b/lib/jxl/base/fast_math-inl.h
+index fa749cc..75a8d1e 100644
+--- a/lib/jxl/base/fast_math-inl.h
++++ b/lib/jxl/base/fast_math-inl.h
+@@ -15 +15 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/base/float.h b/lib/jxl/base/float.h
+index 50af582..825133c 100644
+--- a/lib/jxl/base/float.h
++++ b/lib/jxl/base/float.h
+@@ -9 +9 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/base/rational_polynomial-inl.h b/lib/jxl/base/rational_polynomial-inl.h
+index 7a89c0b..e7f5afc 100644
+--- a/lib/jxl/base/rational_polynomial-inl.h
++++ b/lib/jxl/base/rational_polynomial-inl.h
+@@ -16 +16 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+@@ -19 +19 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/bit_reader_test.cc b/lib/jxl/bit_reader_test.cc
+index 67cd3f8..763d17b 100644
+--- a/lib/jxl/bit_reader_test.cc
++++ b/lib/jxl/bit_reader_test.cc
+@@ -6 +6 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/blending.cc b/lib/jxl/blending.cc
+index 5947a00..9bb7f88 100644
+--- a/lib/jxl/blending.cc
++++ b/lib/jxl/blending.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/blending.h b/lib/jxl/blending.h
+index f7933be..4eb8ae1 100644
+--- a/lib/jxl/blending.h
++++ b/lib/jxl/blending.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/blending_test.cc b/lib/jxl/blending_test.cc
+index 7182616..494756f 100644
+--- a/lib/jxl/blending_test.cc
++++ b/lib/jxl/blending_test.cc
+@@ -6 +6 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/box_content_decoder.h b/lib/jxl/box_content_decoder.h
+index 17db7fa..eb961a9 100644
+--- a/lib/jxl/box_content_decoder.h
++++ b/lib/jxl/box_content_decoder.h
+@@ -10 +10 @@
+-#include <jxl/decode.h>
++#include "lib/include/jxl/decode.h"
+diff --git a/lib/jxl/butteraugli/butteraugli.cc b/lib/jxl/butteraugli/butteraugli.cc
+index 83d1fd2..45e2b71 100644
+--- a/lib/jxl/butteraugli/butteraugli.cc
++++ b/lib/jxl/butteraugli/butteraugli.cc
+@@ -25 +25 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -40 +40 @@
+-#include <hwy/foreach_target.h>
++#include "third_party/highway/hwy/foreach_target.h"
+@@ -271 +271 @@ struct MaltaTag {};
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/butteraugli/butteraugli.h b/lib/jxl/butteraugli/butteraugli.h
+index 823b3ba..f60d2c5 100644
+--- a/lib/jxl/butteraugli/butteraugli.h
++++ b/lib/jxl/butteraugli/butteraugli.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/butteraugli/butteraugli_test.cc b/lib/jxl/butteraugli/butteraugli_test.cc
+index 2681fe4..14ecec2 100644
+--- a/lib/jxl/butteraugli/butteraugli_test.cc
++++ b/lib/jxl/butteraugli/butteraugli_test.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/chroma_from_luma.cc b/lib/jxl/chroma_from_luma.cc
+index 2a44e77..cfb3533 100644
+--- a/lib/jxl/chroma_from_luma.cc
++++ b/lib/jxl/chroma_from_luma.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/chroma_from_luma.h b/lib/jxl/chroma_from_luma.h
+index b23c82c..b9f7072 100644
+--- a/lib/jxl/chroma_from_luma.h
++++ b/lib/jxl/chroma_from_luma.h
+@@ -12 +12 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/cms/color_encoding_cms.h b/lib/jxl/cms/color_encoding_cms.h
+index 28a74d7..999356f 100644
+--- a/lib/jxl/cms/color_encoding_cms.h
++++ b/lib/jxl/cms/color_encoding_cms.h
+@@ -9,3 +9,3 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/cms/jxl_cms.cc b/lib/jxl/cms/jxl_cms.cc
+index 319557b..7eb9e49 100644
+--- a/lib/jxl/cms/jxl_cms.cc
++++ b/lib/jxl/cms/jxl_cms.cc
+@@ -6 +6 @@
+-#include <jxl/cms.h>
++#include "lib/include/jxl/cms.h"
+@@ -12 +12 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+@@ -24,2 +24,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/cms/jxl_cms_internal.h b/lib/jxl/cms/jxl_cms_internal.h
+index 152f867..a361d04 100644
+--- a/lib/jxl/cms/jxl_cms_internal.h
++++ b/lib/jxl/cms/jxl_cms_internal.h
+@@ -11 +11 @@
+-#include <jxl/color_encoding.h>
++#include "lib/include/jxl/color_encoding.h"
+diff --git a/lib/jxl/cms/tone_mapping-inl.h b/lib/jxl/cms/tone_mapping-inl.h
+index 7d09bee..9ce966c 100644
+--- a/lib/jxl/cms/tone_mapping-inl.h
++++ b/lib/jxl/cms/tone_mapping-inl.h
+@@ -13 +13 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/cms/tone_mapping_test.cc b/lib/jxl/cms/tone_mapping_test.cc
+index a0d5696..c7c831b 100644
+--- a/lib/jxl/cms/tone_mapping_test.cc
++++ b/lib/jxl/cms/tone_mapping_test.cc
+@@ -11 +11 @@
+-#include <hwy/foreach_target.h>
++#include "third_party/highway/hwy/foreach_target.h"
+@@ -18,2 +18,2 @@
+-#include <hwy/highway.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/cms/transfer_functions-inl.h b/lib/jxl/cms/transfer_functions-inl.h
+index 9db6455..b9b88b9 100644
+--- a/lib/jxl/cms/transfer_functions-inl.h
++++ b/lib/jxl/cms/transfer_functions-inl.h
+@@ -17 +17 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/cms/transfer_functions_test.cc b/lib/jxl/cms/transfer_functions_test.cc
+index 3a7bd7f..b6d46dd 100644
+--- a/lib/jxl/cms/transfer_functions_test.cc
++++ b/lib/jxl/cms/transfer_functions_test.cc
+@@ -11 +11 @@
+-#include <hwy/foreach_target.h>
++#include "third_party/highway/hwy/foreach_target.h"
+@@ -18,2 +18,2 @@
+-#include <hwy/highway.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/codec_in_out.h b/lib/jxl/codec_in_out.h
+index f71fa96..47a6727 100644
+--- a/lib/jxl/codec_in_out.h
++++ b/lib/jxl/codec_in_out.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/coeff_order.cc b/lib/jxl/coeff_order.cc
+index c741cbe..39dde90 100644
+--- a/lib/jxl/coeff_order.cc
++++ b/lib/jxl/coeff_order.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/coeff_order.h b/lib/jxl/coeff_order.h
+index 2620d91..9aa4e38 100644
+--- a/lib/jxl/coeff_order.h
++++ b/lib/jxl/coeff_order.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/coeff_order_test.cc b/lib/jxl/coeff_order_test.cc
+index 75aca35..e804576 100644
+--- a/lib/jxl/coeff_order_test.cc
++++ b/lib/jxl/coeff_order_test.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/color_encoding_internal.h b/lib/jxl/color_encoding_internal.h
+index 73148b4..24d7dd1 100644
+--- a/lib/jxl/color_encoding_internal.h
++++ b/lib/jxl/color_encoding_internal.h
+@@ -11,3 +11,3 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/color_encoding_internal_test.cc b/lib/jxl/color_encoding_internal_test.cc
+index a7ce308..628cdb0 100644
+--- a/lib/jxl/color_encoding_internal_test.cc
++++ b/lib/jxl/color_encoding_internal_test.cc
+@@ -8 +8 @@
+-#include <jxl/color_encoding.h>
++#include "lib/include/jxl/color_encoding.h"
+diff --git a/lib/jxl/color_management_test.cc b/lib/jxl/color_management_test.cc
+index 2a56edd..dacf8ce 100644
+--- a/lib/jxl/color_management_test.cc
++++ b/lib/jxl/color_management_test.cc
+@@ -6,3 +6,3 @@
+-#include <jxl/cms.h>
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/compressed_dc.cc b/lib/jxl/compressed_dc.cc
+index 994232c..571abfa 100644
+--- a/lib/jxl/compressed_dc.cc
++++ b/lib/jxl/compressed_dc.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -18,2 +18,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/compressed_dc.h b/lib/jxl/compressed_dc.h
+index 12e70d8..be7fdc5 100644
+--- a/lib/jxl/compressed_dc.h
++++ b/lib/jxl/compressed_dc.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/convolve-inl.h b/lib/jxl/convolve-inl.h
+index 3d515b4..743d17c 100644
+--- a/lib/jxl/convolve-inl.h
++++ b/lib/jxl/convolve-inl.h
+@@ -13 +13 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/convolve_separable5.cc b/lib/jxl/convolve_separable5.cc
+index 0331da3..c9ee74a 100644
+--- a/lib/jxl/convolve_separable5.cc
++++ b/lib/jxl/convolve_separable5.cc
+@@ -10,2 +10,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/convolve_symmetric3.cc b/lib/jxl/convolve_symmetric3.cc
+index 4adf4ad..c698dd5 100644
+--- a/lib/jxl/convolve_symmetric3.cc
++++ b/lib/jxl/convolve_symmetric3.cc
+@@ -11,2 +11,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/convolve_symmetric5.cc b/lib/jxl/convolve_symmetric5.cc
+index 327ca28..9f182f1 100644
+--- a/lib/jxl/convolve_symmetric5.cc
++++ b/lib/jxl/convolve_symmetric5.cc
+@@ -11,2 +11,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/convolve_test.cc b/lib/jxl/convolve_test.cc
+index 0a8ff1f..984df56 100644
+--- a/lib/jxl/convolve_test.cc
++++ b/lib/jxl/convolve_test.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+@@ -16,4 +16,4 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
+-#include <hwy/nanobenchmark.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/nanobenchmark.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/data_parallel_test.cc b/lib/jxl/data_parallel_test.cc
+index 1f81d03..b0fb4ac 100644
+--- a/lib/jxl/data_parallel_test.cc
++++ b/lib/jxl/data_parallel_test.cc
+@@ -8 +8 @@
+-#include <jxl/parallel_runner.h>
++#include "lib/include/jxl/parallel_runner.h"
+diff --git a/lib/jxl/dct-inl.h b/lib/jxl/dct-inl.h
+index 8e1b3bd..9836c2b 100644
+--- a/lib/jxl/dct-inl.h
++++ b/lib/jxl/dct-inl.h
+@@ -17 +17 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dct_block-inl.h b/lib/jxl/dct_block-inl.h
+index 6db5f0e..a490049 100644
+--- a/lib/jxl/dct_block-inl.h
++++ b/lib/jxl/dct_block-inl.h
+@@ -17 +17 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dct_test.cc b/lib/jxl/dct_test.cc
+index 9e8f254..4324eab 100644
+--- a/lib/jxl/dct_test.cc
++++ b/lib/jxl/dct_test.cc
+@@ -12,3 +12,3 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/dct_util.h b/lib/jxl/dct_util.h
+index a0036db..f068bcc 100644
+--- a/lib/jxl/dct_util.h
++++ b/lib/jxl/dct_util.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_ans.cc b/lib/jxl/dec_ans.cc
+index d459d49..a157930 100644
+--- a/lib/jxl/dec_ans.cc
++++ b/lib/jxl/dec_ans.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_ans.h b/lib/jxl/dec_ans.h
+index 4e437ff..e278a2b 100644
+--- a/lib/jxl/dec_ans.h
++++ b/lib/jxl/dec_ans.h
+@@ -12,2 +12,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/dec_cache.cc b/lib/jxl/dec_cache.cc
+index 92a59c1..f86fe61 100644
+--- a/lib/jxl/dec_cache.cc
++++ b/lib/jxl/dec_cache.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_cache.h b/lib/jxl/dec_cache.h
+index 9d3204f..12236af 100644
+--- a/lib/jxl/dec_cache.h
++++ b/lib/jxl/dec_cache.h
+@@ -9,3 +9,3 @@
+-#include <jxl/decode.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+@@ -16 +16 @@
+-#include <hwy/base.h>  // HWY_ALIGN_MAX
++#include "third_party/highway/hwy/base.h"  // HWY_ALIGN_MAX
+diff --git a/lib/jxl/dec_context_map.cc b/lib/jxl/dec_context_map.cc
+index 2a2a6e5..c7bf5a0 100644
+--- a/lib/jxl/dec_context_map.cc
++++ b/lib/jxl/dec_context_map.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_context_map.h b/lib/jxl/dec_context_map.h
+index 9f7ac4f..14104ac 100644
+--- a/lib/jxl/dec_context_map.h
++++ b/lib/jxl/dec_context_map.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_external_image.cc b/lib/jxl/dec_external_image.cc
+index 9e3da68..17278cf 100644
+--- a/lib/jxl/dec_external_image.cc
++++ b/lib/jxl/dec_external_image.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+@@ -21,2 +21,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_external_image.h b/lib/jxl/dec_external_image.h
+index 7a29981..724ead9 100644
+--- a/lib/jxl/dec_external_image.h
++++ b/lib/jxl/dec_external_image.h
+@@ -11 +11 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/dec_external_image_gbench.cc b/lib/jxl/dec_external_image_gbench.cc
+index 670f403..af278b5 100644
+--- a/lib/jxl/dec_external_image_gbench.cc
++++ b/lib/jxl/dec_external_image_gbench.cc
+@@ -6 +6 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_frame.cc b/lib/jxl/dec_frame.cc
+index 04c3ee0..fe373d9 100644
+--- a/lib/jxl/dec_frame.cc
++++ b/lib/jxl/dec_frame.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/decode.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_frame.h b/lib/jxl/dec_frame.h
+index 26412fd..f2eda4e 100644
+--- a/lib/jxl/dec_frame.h
++++ b/lib/jxl/dec_frame.h
+@@ -9,2 +9,2 @@
+-#include <jxl/decode.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/dec_group.cc b/lib/jxl/dec_group.cc
+index d1abe2f..b7f64ab 100644
+--- a/lib/jxl/dec_group.cc
++++ b/lib/jxl/dec_group.cc
+@@ -19,2 +19,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_huffman.cc b/lib/jxl/dec_huffman.cc
+index 849b1a5..eea6066 100644
+--- a/lib/jxl/dec_huffman.cc
++++ b/lib/jxl/dec_huffman.cc
+@@ -8 +8 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/dec_modular.cc b/lib/jxl/dec_modular.cc
+index e8dc17f..c572489 100644
+--- a/lib/jxl/dec_modular.cc
++++ b/lib/jxl/dec_modular.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -17,2 +17,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_modular.h b/lib/jxl/dec_modular.h
+index 6081b52..d08636d 100644
+--- a/lib/jxl/dec_modular.h
++++ b/lib/jxl/dec_modular.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_noise.cc b/lib/jxl/dec_noise.cc
+index 949ddc8..8d868b7 100644
+--- a/lib/jxl/dec_noise.cc
++++ b/lib/jxl/dec_noise.cc
+@@ -14,2 +14,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_patch_dictionary.cc b/lib/jxl/dec_patch_dictionary.cc
+index 41eb1cf..d5d4f56 100644
+--- a/lib/jxl/dec_patch_dictionary.cc
++++ b/lib/jxl/dec_patch_dictionary.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_patch_dictionary.h b/lib/jxl/dec_patch_dictionary.h
+index ed20eae..066d5d2 100644
+--- a/lib/jxl/dec_patch_dictionary.h
++++ b/lib/jxl/dec_patch_dictionary.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/dec_transforms-inl.h b/lib/jxl/dec_transforms-inl.h
+index 24a1738..56c611a 100644
+--- a/lib/jxl/dec_transforms-inl.h
++++ b/lib/jxl/dec_transforms-inl.h
+@@ -14 +14 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_transforms_testonly.cc b/lib/jxl/dec_transforms_testonly.cc
+index bed47ee..97ae3db 100644
+--- a/lib/jxl/dec_transforms_testonly.cc
++++ b/lib/jxl/dec_transforms_testonly.cc
+@@ -10,2 +10,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_xyb-inl.h b/lib/jxl/dec_xyb-inl.h
+index c223e05..ee0e92a 100644
+--- a/lib/jxl/dec_xyb-inl.h
++++ b/lib/jxl/dec_xyb-inl.h
+@@ -15 +15 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_xyb.cc b/lib/jxl/dec_xyb.cc
+index 66a45a7..de9014e 100644
+--- a/lib/jxl/dec_xyb.cc
++++ b/lib/jxl/dec_xyb.cc
+@@ -12,2 +12,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/dec_xyb.h b/lib/jxl/dec_xyb.h
+index ee9a51f..94caee5 100644
+--- a/lib/jxl/dec_xyb.h
++++ b/lib/jxl/dec_xyb.h
+@@ -11 +11 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/decode.cc b/lib/jxl/decode.cc
+index 302e511..3e33a68 100644
+--- a/lib/jxl/decode.cc
++++ b/lib/jxl/decode.cc
+@@ -6,3 +6,3 @@
+-#include <jxl/decode.h>
+-#include <jxl/types.h>
+-#include <jxl/version.h>
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/types.h"
++#include "lib/include/jxl/version.h"
+diff --git a/lib/jxl/decode_test.cc b/lib/jxl/decode_test.cc
+index d6e610b..241e352 100644
+--- a/lib/jxl/decode_test.cc
++++ b/lib/jxl/decode_test.cc
+@@ -8,12 +8,12 @@
+-#include <jxl/cms.h>
+-#include <jxl/codestream_header.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/decode.h>
+-#include <jxl/decode_cxx.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
+-#include <jxl/resizable_parallel_runner.h>
+-#include <jxl/resizable_parallel_runner_cxx.h>
+-#include <jxl/thread_parallel_runner.h>
+-#include <jxl/thread_parallel_runner_cxx.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/decode_cxx.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
++#include "lib/include/jxl/resizable_parallel_runner.h"
++#include "lib/include/jxl/resizable_parallel_runner_cxx.h"
++#include "lib/include/jxl/thread_parallel_runner.h"
++#include "lib/include/jxl/thread_parallel_runner_cxx.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/decode_to_jpeg.cc b/lib/jxl/decode_to_jpeg.cc
+index 78941a4..2955341 100644
+--- a/lib/jxl/decode_to_jpeg.cc
++++ b/lib/jxl/decode_to_jpeg.cc
+@@ -8 +8 @@
+-#include <jxl/decode.h>
++#include "lib/include/jxl/decode.h"
+diff --git a/lib/jxl/decode_to_jpeg.h b/lib/jxl/decode_to_jpeg.h
+index 8dd32d6..304db66 100644
+--- a/lib/jxl/decode_to_jpeg.h
++++ b/lib/jxl/decode_to_jpeg.h
+@@ -13 +13 @@
+-#include <jxl/decode.h>
++#include "lib/include/jxl/decode.h"
+diff --git a/lib/jxl/enc_ac_strategy.cc b/lib/jxl/enc_ac_strategy.cc
+index 940c738..2d6f1d0 100644
+--- a/lib/jxl/enc_ac_strategy.cc
++++ b/lib/jxl/enc_ac_strategy.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -21,2 +21,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_ac_strategy.h b/lib/jxl/enc_ac_strategy.h
+index 9d7ec6c..042423f 100644
+--- a/lib/jxl/enc_ac_strategy.h
++++ b/lib/jxl/enc_ac_strategy.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_adaptive_quantization.cc b/lib/jxl/enc_adaptive_quantization.cc
+index 98471fc..c41cb3e 100644
+--- a/lib/jxl/enc_adaptive_quantization.cc
++++ b/lib/jxl/enc_adaptive_quantization.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -22,2 +22,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_adaptive_quantization.h b/lib/jxl/enc_adaptive_quantization.h
+index 26f6965..3433abe 100644
+--- a/lib/jxl/enc_adaptive_quantization.h
++++ b/lib/jxl/enc_adaptive_quantization.h
+@@ -9 +9 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/enc_ans.cc b/lib/jxl/enc_ans.cc
+index f42fc6d..9b56c31 100644
+--- a/lib/jxl/enc_ans.cc
++++ b/lib/jxl/enc_ans.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_ans.h b/lib/jxl/enc_ans.h
+index f5cdc01..fa90a59 100644
+--- a/lib/jxl/enc_ans.h
++++ b/lib/jxl/enc_ans.h
+@@ -12 +12 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_bit_writer.cc b/lib/jxl/enc_bit_writer.cc
+index 9d03d6d..c145a0f 100644
+--- a/lib/jxl/enc_bit_writer.cc
++++ b/lib/jxl/enc_bit_writer.cc
+@@ -8 +8 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_bit_writer.h b/lib/jxl/enc_bit_writer.h
+index 1ed7342..0a46976 100644
+--- a/lib/jxl/enc_bit_writer.h
++++ b/lib/jxl/enc_bit_writer.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_butteraugli_comparator.h b/lib/jxl/enc_butteraugli_comparator.h
+index f900503..41af595 100644
+--- a/lib/jxl/enc_butteraugli_comparator.h
++++ b/lib/jxl/enc_butteraugli_comparator.h
+@@ -9 +9 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/enc_cache.h b/lib/jxl/enc_cache.h
+index 138a7c8..bf751b3 100644
+--- a/lib/jxl/enc_cache.h
++++ b/lib/jxl/enc_cache.h
+@@ -9,2 +9,2 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_chroma_from_luma.cc b/lib/jxl/enc_chroma_from_luma.cc
+index 2cf21bd..c7652cf 100644
+--- a/lib/jxl/enc_chroma_from_luma.cc
++++ b/lib/jxl/enc_chroma_from_luma.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -14 +14 @@
+-#include <hwy/base.h>  // HWY_ALIGN_MAX
++#include "third_party/highway/hwy/base.h"  // HWY_ALIGN_MAX
+@@ -18,2 +18,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_chroma_from_luma.h b/lib/jxl/enc_chroma_from_luma.h
+index 54e6e62..15ee655 100644
+--- a/lib/jxl/enc_chroma_from_luma.h
++++ b/lib/jxl/enc_chroma_from_luma.h
+@@ -12 +12 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_cluster.cc b/lib/jxl/enc_cluster.cc
+index 65eb464..0f37e32 100644
+--- a/lib/jxl/enc_cluster.cc
++++ b/lib/jxl/enc_cluster.cc
+@@ -20,2 +20,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_coeff_order.cc b/lib/jxl/enc_coeff_order.cc
+index acc13f1..fcb0b58 100644
+--- a/lib/jxl/enc_coeff_order.cc
++++ b/lib/jxl/enc_coeff_order.cc
+@@ -6 +6 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_comparator.cc b/lib/jxl/enc_comparator.cc
+index 4bb722a..064d93b 100644
+--- a/lib/jxl/enc_comparator.cc
++++ b/lib/jxl/enc_comparator.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_comparator.h b/lib/jxl/enc_comparator.h
+index 6ae6913..52112b7 100644
+--- a/lib/jxl/enc_comparator.h
++++ b/lib/jxl/enc_comparator.h
+@@ -9 +9 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/enc_context_map.cc b/lib/jxl/enc_context_map.cc
+index c5a9a51..1047a75 100644
+--- a/lib/jxl/enc_context_map.cc
++++ b/lib/jxl/enc_context_map.cc
+@@ -10,2 +10,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_debug_image.cc b/lib/jxl/enc_debug_image.cc
+index a1fd910..cb0807e 100644
+--- a/lib/jxl/enc_debug_image.cc
++++ b/lib/jxl/enc_debug_image.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_detect_dots.cc b/lib/jxl/enc_detect_dots.cc
+index 6fde418..162ba4a 100644
+--- a/lib/jxl/enc_detect_dots.cc
++++ b/lib/jxl/enc_detect_dots.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -20,2 +20,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_entropy_coder.cc b/lib/jxl/enc_entropy_coder.cc
+index 8f7e678..9787ea4 100644
+--- a/lib/jxl/enc_entropy_coder.cc
++++ b/lib/jxl/enc_entropy_coder.cc
+@@ -14,2 +14,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_external_image.cc b/lib/jxl/enc_external_image.cc
+index aafcf38..8812dca 100644
+--- a/lib/jxl/enc_external_image.cc
++++ b/lib/jxl/enc_external_image.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_external_image.h b/lib/jxl/enc_external_image.h
+index 0d0fb75..fe2d78e 100644
+--- a/lib/jxl/enc_external_image.h
++++ b/lib/jxl/enc_external_image.h
+@@ -11 +11 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_external_image_gbench.cc b/lib/jxl/enc_external_image_gbench.cc
+index 7f6aa7f..613ca5a 100644
+--- a/lib/jxl/enc_external_image_gbench.cc
++++ b/lib/jxl/enc_external_image_gbench.cc
+@@ -6 +6 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_external_image_test.cc b/lib/jxl/enc_external_image_test.cc
+index e620695..da6abb7 100644
+--- a/lib/jxl/enc_external_image_test.cc
++++ b/lib/jxl/enc_external_image_test.cc
+@@ -8 +8 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_fast_lossless.h b/lib/jxl/enc_fast_lossless.h
+index 9c370ab..6f85cec 100644
+--- a/lib/jxl/enc_fast_lossless.h
++++ b/lib/jxl/enc_fast_lossless.h
+@@ -17 +17 @@
+-#include <jxl/encode.h>
++#include "lib/include/jxl/encode.h"
+diff --git a/lib/jxl/enc_frame.cc b/lib/jxl/enc_frame.cc
+index 66d1a5e..179b3c9 100644
+--- a/lib/jxl/enc_frame.cc
++++ b/lib/jxl/enc_frame.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_frame.h b/lib/jxl/enc_frame.h
+index e96f077..4be83ca 100644
+--- a/lib/jxl/enc_frame.h
++++ b/lib/jxl/enc_frame.h
+@@ -9,3 +9,3 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_gaborish.cc b/lib/jxl/enc_gaborish.cc
+index 4e24abf..01206af 100644
+--- a/lib/jxl/enc_gaborish.cc
++++ b/lib/jxl/enc_gaborish.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -10 +10 @@
+-#include <hwy/base.h>
++#include "third_party/highway/hwy/base.h"
+diff --git a/lib/jxl/enc_gaborish_test.cc b/lib/jxl/enc_gaborish_test.cc
+index 906a9a5..4b874d7 100644
+--- a/lib/jxl/enc_gaborish_test.cc
++++ b/lib/jxl/enc_gaborish_test.cc
+@@ -8 +8 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+@@ -10 +10 @@
+-#include <hwy/base.h>
++#include "third_party/highway/hwy/base.h"
+diff --git a/lib/jxl/enc_group.cc b/lib/jxl/enc_group.cc
+index 8896ee3..caf3d7d 100644
+--- a/lib/jxl/enc_group.cc
++++ b/lib/jxl/enc_group.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -15,2 +15,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_heuristics.cc b/lib/jxl/enc_heuristics.cc
+index a8bf241..f14f466 100644
+--- a/lib/jxl/enc_heuristics.cc
++++ b/lib/jxl/enc_heuristics.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_heuristics.h b/lib/jxl/enc_heuristics.h
+index a184341..0b72bab 100644
+--- a/lib/jxl/enc_heuristics.h
++++ b/lib/jxl/enc_heuristics.h
+@@ -11 +11 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/enc_icc_codec.cc b/lib/jxl/enc_icc_codec.cc
+index e294de7..01fcde3 100644
+--- a/lib/jxl/enc_icc_codec.cc
++++ b/lib/jxl/enc_icc_codec.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_image_bundle.cc b/lib/jxl/enc_image_bundle.cc
+index 1d9cb7a..be12247 100644
+--- a/lib/jxl/enc_image_bundle.cc
++++ b/lib/jxl/enc_image_bundle.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_image_bundle.h b/lib/jxl/enc_image_bundle.h
+index c1180a6..ebc91fb 100644
+--- a/lib/jxl/enc_image_bundle.h
++++ b/lib/jxl/enc_image_bundle.h
+@@ -9 +9 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/enc_modular.cc b/lib/jxl/enc_modular.cc
+index 1620a5b..263397b 100644
+--- a/lib/jxl/enc_modular.cc
++++ b/lib/jxl/enc_modular.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_modular.h b/lib/jxl/enc_modular.h
+index de52917..acd3b7d 100644
+--- a/lib/jxl/enc_modular.h
++++ b/lib/jxl/enc_modular.h
+@@ -9,2 +9,2 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_params.h b/lib/jxl/enc_params.h
+index 8c7e54a..1afdae8 100644
+--- a/lib/jxl/enc_params.h
++++ b/lib/jxl/enc_params.h
+@@ -11,2 +11,2 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/encode.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/encode.h"
+diff --git a/lib/jxl/enc_patch_dictionary.cc b/lib/jxl/enc_patch_dictionary.cc
+index 5fdfc57..ff82d04 100644
+--- a/lib/jxl/enc_patch_dictionary.cc
++++ b/lib/jxl/enc_patch_dictionary.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_patch_dictionary.h b/lib/jxl/enc_patch_dictionary.h
+index 2afb695..78ace2e 100644
+--- a/lib/jxl/enc_patch_dictionary.h
++++ b/lib/jxl/enc_patch_dictionary.h
+@@ -11 +11 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/enc_quant_weights.cc b/lib/jxl/enc_quant_weights.cc
+index a74593a..5013115 100644
+--- a/lib/jxl/enc_quant_weights.cc
++++ b/lib/jxl/enc_quant_weights.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/enc_quant_weights.h b/lib/jxl/enc_quant_weights.h
+index fac3cde..cc3d79f 100644
+--- a/lib/jxl/enc_quant_weights.h
++++ b/lib/jxl/enc_quant_weights.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/enc_transforms-inl.h b/lib/jxl/enc_transforms-inl.h
+index cadd83b..b55387a 100644
+--- a/lib/jxl/enc_transforms-inl.h
++++ b/lib/jxl/enc_transforms-inl.h
+@@ -15 +15 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_transforms.cc b/lib/jxl/enc_transforms.cc
+index 9f14c0e..bb92105 100644
+--- a/lib/jxl/enc_transforms.cc
++++ b/lib/jxl/enc_transforms.cc
+@@ -10,2 +10,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_xyb.cc b/lib/jxl/enc_xyb.cc
+index 796855c..3ee5039 100644
+--- a/lib/jxl/enc_xyb.cc
++++ b/lib/jxl/enc_xyb.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -15,2 +15,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/enc_xyb.h b/lib/jxl/enc_xyb.h
+index 37ae66d..95c68f3 100644
+--- a/lib/jxl/enc_xyb.h
++++ b/lib/jxl/enc_xyb.h
+@@ -11 +11 @@
+-#include <jxl/cms_interface.h>
++#include "lib/include/jxl/cms_interface.h"
+diff --git a/lib/jxl/encode.cc b/lib/jxl/encode.cc
+index 12e6f2b..dd447ad 100644
+--- a/lib/jxl/encode.cc
++++ b/lib/jxl/encode.cc
+@@ -7,6 +7,6 @@
+-#include <jxl/cms.h>
+-#include <jxl/codestream_header.h>
+-#include <jxl/encode.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
+-#include <jxl/version.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
++#include "lib/include/jxl/version.h"
+diff --git a/lib/jxl/encode_internal.h b/lib/jxl/encode_internal.h
+index 16ddd32..eb7acdc 100644
+--- a/lib/jxl/encode_internal.h
++++ b/lib/jxl/encode_internal.h
+@@ -10,5 +10,5 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/codestream_header.h>
+-#include <jxl/encode.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/encode_test.cc b/lib/jxl/encode_test.cc
+index 3e79dde..d2e2fb8 100644
+--- a/lib/jxl/encode_test.cc
++++ b/lib/jxl/encode_test.cc
+@@ -6,10 +6,10 @@
+-#include <jxl/cms.h>
+-#include <jxl/cms_interface.h>
+-#include <jxl/codestream_header.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/decode.h>
+-#include <jxl/decode_cxx.h>
+-#include <jxl/encode.h>
+-#include <jxl/encode_cxx.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/decode_cxx.h"
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/encode_cxx.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/entropy_coder.cc b/lib/jxl/entropy_coder.cc
+index 3d86546..1cebea8 100644
+--- a/lib/jxl/entropy_coder.cc
++++ b/lib/jxl/entropy_coder.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/entropy_coder.h b/lib/jxl/entropy_coder.h
+index f66f548..aebec13 100644
+--- a/lib/jxl/entropy_coder.h
++++ b/lib/jxl/entropy_coder.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/fake_parallel_runner_testonly.h b/lib/jxl/fake_parallel_runner_testonly.h
+index 4ca422e..dfa9548 100644
+--- a/lib/jxl/fake_parallel_runner_testonly.h
++++ b/lib/jxl/fake_parallel_runner_testonly.h
+@@ -9 +9 @@
+-#include <jxl/parallel_runner.h>
++#include "lib/include/jxl/parallel_runner.h"
+diff --git a/lib/jxl/fast_math_test.cc b/lib/jxl/fast_math_test.cc
+index 3002956..dcdab76 100644
+--- a/lib/jxl/fast_math_test.cc
++++ b/lib/jxl/fast_math_test.cc
+@@ -8 +8 @@
+-#include <jxl/cms.h>
++#include "lib/include/jxl/cms.h"
+@@ -10 +10 @@
+-#include <hwy/foreach_target.h>
++#include "third_party/highway/hwy/foreach_target.h"
+@@ -21,2 +21,2 @@
+-#include <hwy/highway.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/field_encodings.h b/lib/jxl/field_encodings.h
+index 6da6db3..dac1954 100644
+--- a/lib/jxl/field_encodings.h
++++ b/lib/jxl/field_encodings.h
+@@ -13 +13 @@
+-#include <hwy/base.h>
++#include "third_party/highway/hwy/base.h"
+diff --git a/lib/jxl/fields.cc b/lib/jxl/fields.cc
+index 6cbdd2e..19f8969 100644
+--- a/lib/jxl/fields.cc
++++ b/lib/jxl/fields.cc
+@@ -12 +12 @@
+-#include <hwy/base.h>
++#include "third_party/highway/hwy/base.h"
+diff --git a/lib/jxl/fields_test.cc b/lib/jxl/fields_test.cc
+index 8358bd6..d58668a 100644
+--- a/lib/jxl/fields_test.cc
++++ b/lib/jxl/fields_test.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/gradient_test.cc b/lib/jxl/gradient_test.cc
+index f1be2ac..f552fe1 100644
+--- a/lib/jxl/gradient_test.cc
++++ b/lib/jxl/gradient_test.cc
+@@ -6,2 +6,2 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/icc_codec.cc b/lib/jxl/icc_codec.cc
+index 24b5753..feeae16 100644
+--- a/lib/jxl/icc_codec.cc
++++ b/lib/jxl/icc_codec.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/icc_codec.h b/lib/jxl/icc_codec.h
+index 046487e..6483e6c 100644
+--- a/lib/jxl/icc_codec.h
++++ b/lib/jxl/icc_codec.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/icc_codec_test.cc b/lib/jxl/icc_codec_test.cc
+index 3044452..aefa101 100644
+--- a/lib/jxl/icc_codec_test.cc
++++ b/lib/jxl/icc_codec_test.cc
+@@ -6 +6 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/image.cc b/lib/jxl/image.cc
+index f7a05c8..95c35ae 100644
+--- a/lib/jxl/image.cc
++++ b/lib/jxl/image.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/image.h b/lib/jxl/image.h
+index 633213d..870b4e9 100644
+--- a/lib/jxl/image.h
++++ b/lib/jxl/image.h
+@@ -16 +16 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/image_bundle.h b/lib/jxl/image_bundle.h
+index 1da70e3..58d000c 100644
+--- a/lib/jxl/image_bundle.h
++++ b/lib/jxl/image_bundle.h
+@@ -11,2 +11,2 @@
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/image_bundle_test.cc b/lib/jxl/image_bundle_test.cc
+index c924499..ab28a0d 100644
+--- a/lib/jxl/image_bundle_test.cc
++++ b/lib/jxl/image_bundle_test.cc
+@@ -6 +6 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/image_metadata.h b/lib/jxl/image_metadata.h
+index 5e5bf6d..af901c3 100644
+--- a/lib/jxl/image_metadata.h
++++ b/lib/jxl/image_metadata.h
+@@ -12 +12 @@
+-#include <jxl/codestream_header.h>
++#include "lib/include/jxl/codestream_header.h"
+diff --git a/lib/jxl/image_ops.h b/lib/jxl/image_ops.h
+index 0dc4948..2e7979f 100644
+--- a/lib/jxl/image_ops.h
++++ b/lib/jxl/image_ops.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/inverse_mtf-inl.h b/lib/jxl/inverse_mtf-inl.h
+index 8c63316..a93e11d 100644
+--- a/lib/jxl/inverse_mtf-inl.h
++++ b/lib/jxl/inverse_mtf-inl.h
+@@ -15 +15 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/jpeg/enc_jpeg_data.cc b/lib/jxl/jpeg/enc_jpeg_data.cc
+index 3aeeb68..cf34d36 100644
+--- a/lib/jxl/jpeg/enc_jpeg_data.cc
++++ b/lib/jxl/jpeg/enc_jpeg_data.cc
+@@ -9,3 +9,3 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/jpeg/enc_jpeg_data.h b/lib/jxl/jpeg/enc_jpeg_data.h
+index fe5fe75..f14bf98 100644
+--- a/lib/jxl/jpeg/enc_jpeg_data.h
++++ b/lib/jxl/jpeg/enc_jpeg_data.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/jpeg/jpeg_data.cc b/lib/jxl/jpeg/jpeg_data.cc
+index f3144dd..c491a5f 100644
+--- a/lib/jxl/jpeg/jpeg_data.cc
++++ b/lib/jxl/jpeg/jpeg_data.cc
+@@ -8 +8 @@
+-#include <jxl/types.h>
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/jxl_test.cc b/lib/jxl/jxl_test.cc
+index ddf9842..8955511 100644
+--- a/lib/jxl/jxl_test.cc
++++ b/lib/jxl/jxl_test.cc
+@@ -8,5 +8,5 @@
+-#include <jxl/cms.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/encode.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/memory_manager_internal.cc b/lib/jxl/memory_manager_internal.cc
+index 8806d24..c11590d 100644
+--- a/lib/jxl/memory_manager_internal.cc
++++ b/lib/jxl/memory_manager_internal.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+@@ -16 +16 @@
+-#include <hwy/base.h>  // kMaxVectorSize
++#include "third_party/highway/hwy/base.h"  // kMaxVectorSize
+diff --git a/lib/jxl/memory_manager_internal.h b/lib/jxl/memory_manager_internal.h
+index 30d2d86..062218b 100644
+--- a/lib/jxl/memory_manager_internal.h
++++ b/lib/jxl/memory_manager_internal.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/encoding/dec_ma.cc b/lib/jxl/modular/encoding/dec_ma.cc
+index 8278005..2dc930a 100644
+--- a/lib/jxl/modular/encoding/dec_ma.cc
++++ b/lib/jxl/modular/encoding/dec_ma.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/encoding/dec_ma.h b/lib/jxl/modular/encoding/dec_ma.h
+index 1bce21b..28ddc79 100644
+--- a/lib/jxl/modular/encoding/dec_ma.h
++++ b/lib/jxl/modular/encoding/dec_ma.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/encoding/enc_encoding.cc b/lib/jxl/modular/encoding/enc_encoding.cc
+index 3fd845b..86857dd 100644
+--- a/lib/jxl/modular/encoding/enc_encoding.cc
++++ b/lib/jxl/modular/encoding/enc_encoding.cc
+@@ -6 +6 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/encoding/enc_ma.cc b/lib/jxl/modular/encoding/enc_ma.cc
+index 96f47dd..50f5ce1 100644
+--- a/lib/jxl/modular/encoding/enc_ma.cc
++++ b/lib/jxl/modular/encoding/enc_ma.cc
+@@ -19,2 +19,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/modular/encoding/encoding.cc b/lib/jxl/modular/encoding/encoding.cc
+index b2e4a00..dec8115 100644
+--- a/lib/jxl/modular/encoding/encoding.cc
++++ b/lib/jxl/modular/encoding/encoding.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/modular_image.cc b/lib/jxl/modular/modular_image.cc
+index 8e5ab61..834bd2f 100644
+--- a/lib/jxl/modular/modular_image.cc
++++ b/lib/jxl/modular/modular_image.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/modular_image.h b/lib/jxl/modular/modular_image.h
+index fdae8b9..1cdff48 100644
+--- a/lib/jxl/modular/modular_image.h
++++ b/lib/jxl/modular/modular_image.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/transform/enc_palette.cc b/lib/jxl/modular/transform/enc_palette.cc
+index 3392b4f..c2db309 100644
+--- a/lib/jxl/modular/transform/enc_palette.cc
++++ b/lib/jxl/modular/transform/enc_palette.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/transform/enc_squeeze.cc b/lib/jxl/modular/transform/enc_squeeze.cc
+index 34dcd86..2a1852d 100644
+--- a/lib/jxl/modular/transform/enc_squeeze.cc
++++ b/lib/jxl/modular/transform/enc_squeeze.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/transform/palette.cc b/lib/jxl/modular/transform/palette.cc
+index ab4ff11..93f6bdf 100644
+--- a/lib/jxl/modular/transform/palette.cc
++++ b/lib/jxl/modular/transform/palette.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/modular/transform/rct.cc b/lib/jxl/modular/transform/rct.cc
+index ff77812..65db4ef 100644
+--- a/lib/jxl/modular/transform/rct.cc
++++ b/lib/jxl/modular/transform/rct.cc
+@@ -9,2 +9,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/modular/transform/squeeze.cc b/lib/jxl/modular/transform/squeeze.cc
+index de685f7..fbef70f 100644
+--- a/lib/jxl/modular/transform/squeeze.cc
++++ b/lib/jxl/modular/transform/squeeze.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -19,2 +19,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/modular_test.cc b/lib/jxl/modular_test.cc
+index 030e46a..0d64685 100644
+--- a/lib/jxl/modular_test.cc
++++ b/lib/jxl/modular_test.cc
+@@ -6,4 +6,4 @@
+-#include <jxl/cms.h>
+-#include <jxl/encode.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/opsin_image_test.cc b/lib/jxl/opsin_image_test.cc
+index a00df6b..69c8769 100644
+--- a/lib/jxl/opsin_image_test.cc
++++ b/lib/jxl/opsin_image_test.cc
+@@ -6,2 +6,2 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/opsin_inverse_test.cc b/lib/jxl/opsin_inverse_test.cc
+index aa1ae38..2ed0820 100644
+--- a/lib/jxl/opsin_inverse_test.cc
++++ b/lib/jxl/opsin_inverse_test.cc
+@@ -6,2 +6,2 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/padded_bytes.h b/lib/jxl/padded_bytes.h
+index 826b79d..045ef96 100644
+--- a/lib/jxl/padded_bytes.h
++++ b/lib/jxl/padded_bytes.h
+@@ -11 +11 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/padded_bytes_test.cc b/lib/jxl/padded_bytes_test.cc
+index b6c7c18..961862c 100644
+--- a/lib/jxl/padded_bytes_test.cc
++++ b/lib/jxl/padded_bytes_test.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/passes_state.cc b/lib/jxl/passes_state.cc
+index be6302b..629cf21 100644
+--- a/lib/jxl/passes_state.cc
++++ b/lib/jxl/passes_state.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/passes_state.h b/lib/jxl/passes_state.h
+index f395158..17e2901 100644
+--- a/lib/jxl/passes_state.h
++++ b/lib/jxl/passes_state.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/passes_test.cc b/lib/jxl/passes_test.cc
+index 418f5d0..2d63e2e 100644
+--- a/lib/jxl/passes_test.cc
++++ b/lib/jxl/passes_test.cc
+@@ -6,3 +6,3 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/patch_dictionary_test.cc b/lib/jxl/patch_dictionary_test.cc
+index 32f021a..143551c 100644
+--- a/lib/jxl/patch_dictionary_test.cc
++++ b/lib/jxl/patch_dictionary_test.cc
+@@ -6,2 +6,2 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/preview_test.cc b/lib/jxl/preview_test.cc
+index 9c49bc3..27f5970 100644
+--- a/lib/jxl/preview_test.cc
++++ b/lib/jxl/preview_test.cc
+@@ -6,2 +6,2 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/quant_weights.cc b/lib/jxl/quant_weights.cc
+index 793ae43..7dc2902 100644
+--- a/lib/jxl/quant_weights.cc
++++ b/lib/jxl/quant_weights.cc
+@@ -7 +7 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -22,2 +22,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/quant_weights.h b/lib/jxl/quant_weights.h
+index 60c84ab..027826e 100644
+--- a/lib/jxl/quant_weights.h
++++ b/lib/jxl/quant_weights.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/quant_weights_test.cc b/lib/jxl/quant_weights_test.cc
+index 514c5ca..b8c2b27 100644
+--- a/lib/jxl/quant_weights_test.cc
++++ b/lib/jxl/quant_weights_test.cc
+@@ -7 +7 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -12,2 +12,2 @@
+-#include <hwy/base.h>  // HWY_ALIGN_MAX
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/base.h"  // HWY_ALIGN_MAX
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/quantizer-inl.h b/lib/jxl/quantizer-inl.h
+index 64d273c..03626b0 100644
+--- a/lib/jxl/quantizer-inl.h
++++ b/lib/jxl/quantizer-inl.h
+@@ -15 +15 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/quantizer_test.cc b/lib/jxl/quantizer_test.cc
+index dcc3cbd..2b4a401 100644
+--- a/lib/jxl/quantizer_test.cc
++++ b/lib/jxl/quantizer_test.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/rational_polynomial_test.cc b/lib/jxl/rational_polynomial_test.cc
+index 0162887..f6a8d31 100644
+--- a/lib/jxl/rational_polynomial_test.cc
++++ b/lib/jxl/rational_polynomial_test.cc
+@@ -11,3 +11,3 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/render_pipeline/low_memory_render_pipeline.h b/lib/jxl/render_pipeline/low_memory_render_pipeline.h
+index b1d23b8..eb1e5c8 100644
+--- a/lib/jxl/render_pipeline/low_memory_render_pipeline.h
++++ b/lib/jxl/render_pipeline/low_memory_render_pipeline.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/render_pipeline/render_pipeline.cc b/lib/jxl/render_pipeline/render_pipeline.cc
+index 0474702..e7ba673 100644
+--- a/lib/jxl/render_pipeline/render_pipeline.cc
++++ b/lib/jxl/render_pipeline/render_pipeline.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/render_pipeline/render_pipeline.h b/lib/jxl/render_pipeline/render_pipeline.h
+index 073f377..a43d1c0 100644
+--- a/lib/jxl/render_pipeline/render_pipeline.h
++++ b/lib/jxl/render_pipeline/render_pipeline.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/render_pipeline/render_pipeline_test.cc b/lib/jxl/render_pipeline/render_pipeline_test.cc
+index 3785883..f245749 100644
+--- a/lib/jxl/render_pipeline/render_pipeline_test.cc
++++ b/lib/jxl/render_pipeline/render_pipeline_test.cc
+@@ -8 +8 @@
+-#include <jxl/cms.h>
++#include "lib/include/jxl/cms.h"
+diff --git a/lib/jxl/render_pipeline/simple_render_pipeline.cc b/lib/jxl/render_pipeline/simple_render_pipeline.cc
+index 2d34f2c..a06f14b 100644
+--- a/lib/jxl/render_pipeline/simple_render_pipeline.cc
++++ b/lib/jxl/render_pipeline/simple_render_pipeline.cc
+@@ -11 +11 @@
+-#include <hwy/base.h>
++#include "third_party/highway/hwy/base.h"
+diff --git a/lib/jxl/render_pipeline/simple_render_pipeline.h b/lib/jxl/render_pipeline/simple_render_pipeline.h
+index 6ddf0a9..0c89d5e 100644
+--- a/lib/jxl/render_pipeline/simple_render_pipeline.h
++++ b/lib/jxl/render_pipeline/simple_render_pipeline.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/render_pipeline/stage_blending.cc b/lib/jxl/render_pipeline/stage_blending.cc
+index 96db74c..c841411 100644
+--- a/lib/jxl/render_pipeline/stage_blending.cc
++++ b/lib/jxl/render_pipeline/stage_blending.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -12,2 +12,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_chroma_upsampling.cc b/lib/jxl/render_pipeline/stage_chroma_upsampling.cc
+index 2bc88ad..9654b6b 100644
+--- a/lib/jxl/render_pipeline/stage_chroma_upsampling.cc
++++ b/lib/jxl/render_pipeline/stage_chroma_upsampling.cc
+@@ -10,2 +10,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_cms.cc b/lib/jxl/render_pipeline/stage_cms.cc
+index 15cce2b..2fe2803 100644
+--- a/lib/jxl/render_pipeline/stage_cms.cc
++++ b/lib/jxl/render_pipeline/stage_cms.cc
+@@ -16,2 +16,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_epf.cc b/lib/jxl/render_pipeline/stage_epf.cc
+index 66fef87..4a7ef02 100644
+--- a/lib/jxl/render_pipeline/stage_epf.cc
++++ b/lib/jxl/render_pipeline/stage_epf.cc
+@@ -16,2 +16,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_from_linear.cc b/lib/jxl/render_pipeline/stage_from_linear.cc
+index daeefb2..84a3d41 100644
+--- a/lib/jxl/render_pipeline/stage_from_linear.cc
++++ b/lib/jxl/render_pipeline/stage_from_linear.cc
+@@ -12,2 +12,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_gaborish.cc b/lib/jxl/render_pipeline/stage_gaborish.cc
+index e6313de..edffff0 100644
+--- a/lib/jxl/render_pipeline/stage_gaborish.cc
++++ b/lib/jxl/render_pipeline/stage_gaborish.cc
+@@ -10,2 +10,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_noise.cc b/lib/jxl/render_pipeline/stage_noise.cc
+index 5a24118..d7db78b 100644
+--- a/lib/jxl/render_pipeline/stage_noise.cc
++++ b/lib/jxl/render_pipeline/stage_noise.cc
+@@ -13,2 +13,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_splines.cc b/lib/jxl/render_pipeline/stage_splines.cc
+index 670287e..51a8c50 100644
+--- a/lib/jxl/render_pipeline/stage_splines.cc
++++ b/lib/jxl/render_pipeline/stage_splines.cc
+@@ -13,2 +13,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_to_linear.cc b/lib/jxl/render_pipeline/stage_to_linear.cc
+index 96c90dd..5a4f9c9 100644
+--- a/lib/jxl/render_pipeline/stage_to_linear.cc
++++ b/lib/jxl/render_pipeline/stage_to_linear.cc
+@@ -12,2 +12,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_tone_mapping.cc b/lib/jxl/render_pipeline/stage_tone_mapping.cc
+index 66744e6..a198804 100644
+--- a/lib/jxl/render_pipeline/stage_tone_mapping.cc
++++ b/lib/jxl/render_pipeline/stage_tone_mapping.cc
+@@ -12,2 +12,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_upsampling.cc b/lib/jxl/render_pipeline/stage_upsampling.cc
+index ad31d82..cf67c17 100644
+--- a/lib/jxl/render_pipeline/stage_upsampling.cc
++++ b/lib/jxl/render_pipeline/stage_upsampling.cc
+@@ -13,2 +13,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_write.cc b/lib/jxl/render_pipeline/stage_write.cc
+index 533ff5b..64145b3 100644
+--- a/lib/jxl/render_pipeline/stage_write.cc
++++ b/lib/jxl/render_pipeline/stage_write.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -26,2 +26,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_write.h b/lib/jxl/render_pipeline/stage_write.h
+index 9a7f2db..6690e4c 100644
+--- a/lib/jxl/render_pipeline/stage_write.h
++++ b/lib/jxl/render_pipeline/stage_write.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/render_pipeline/stage_xyb.cc b/lib/jxl/render_pipeline/stage_xyb.cc
+index 74d2899..33d1682 100644
+--- a/lib/jxl/render_pipeline/stage_xyb.cc
++++ b/lib/jxl/render_pipeline/stage_xyb.cc
+@@ -13,2 +13,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/render_pipeline/stage_ycbcr.cc b/lib/jxl/render_pipeline/stage_ycbcr.cc
+index f21a00c..e33fc6c 100644
+--- a/lib/jxl/render_pipeline/stage_ycbcr.cc
++++ b/lib/jxl/render_pipeline/stage_ycbcr.cc
+@@ -10,2 +10,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/roundtrip_test.cc b/lib/jxl/roundtrip_test.cc
+index 56f040a..1100b30 100644
+--- a/lib/jxl/roundtrip_test.cc
++++ b/lib/jxl/roundtrip_test.cc
+@@ -6,8 +6,8 @@
+-#include <jxl/cms.h>
+-#include <jxl/codestream_header.h>
+-#include <jxl/color_encoding.h>
+-#include <jxl/decode.h>
+-#include <jxl/decode_cxx.h>
+-#include <jxl/encode.h>
+-#include <jxl/encode_cxx.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/color_encoding.h"
++#include "lib/include/jxl/decode.h"
++#include "lib/include/jxl/decode_cxx.h"
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/encode_cxx.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/simd_util-inl.h b/lib/jxl/simd_util-inl.h
+index 77b207f..f8acd77 100644
+--- a/lib/jxl/simd_util-inl.h
++++ b/lib/jxl/simd_util-inl.h
+@@ -15 +15 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/simd_util.cc b/lib/jxl/simd_util.cc
+index 8f33797..8774191 100644
+--- a/lib/jxl/simd_util.cc
++++ b/lib/jxl/simd_util.cc
+@@ -12,2 +12,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/simd_util_test.cc b/lib/jxl/simd_util_test.cc
+index 94f7788..bf35b21 100644
+--- a/lib/jxl/simd_util_test.cc
++++ b/lib/jxl/simd_util_test.cc
+@@ -10 +10 @@
+-#include <hwy/foreach_target.h>
++#include "third_party/highway/hwy/foreach_target.h"
+@@ -15,2 +15,2 @@
+-#include <hwy/highway.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/jxl/speed_tier_test.cc b/lib/jxl/speed_tier_test.cc
+index 4fedfae..daf958a 100644
+--- a/lib/jxl/speed_tier_test.cc
++++ b/lib/jxl/speed_tier_test.cc
+@@ -6,2 +6,2 @@
+-#include <jxl/encode.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/encode.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/splines.cc b/lib/jxl/splines.cc
+index 52b1c05..5baf2b0 100644
+--- a/lib/jxl/splines.cc
++++ b/lib/jxl/splines.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+@@ -28,2 +28,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/splines.h b/lib/jxl/splines.h
+index b1de65a..4ed2a0b 100644
+--- a/lib/jxl/splines.h
++++ b/lib/jxl/splines.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/splines_test.cc b/lib/jxl/splines_test.cc
+index 03c7759..d3bc02e 100644
+--- a/lib/jxl/splines_test.cc
++++ b/lib/jxl/splines_test.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/cms.h>
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/test_image.cc b/lib/jxl/test_image.cc
+index ef09c26..c36a8d0 100644
+--- a/lib/jxl/test_image.cc
++++ b/lib/jxl/test_image.cc
+@@ -8 +8 @@
+-#include <jxl/encode.h>
++#include "lib/include/jxl/encode.h"
+diff --git a/lib/jxl/test_image.h b/lib/jxl/test_image.h
+index 48afe88..9e8552c 100644
+--- a/lib/jxl/test_image.h
++++ b/lib/jxl/test_image.h
+@@ -9,2 +9,2 @@
+-#include <jxl/codestream_header.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/test_memory_manager.cc b/lib/jxl/test_memory_manager.cc
+index ab999e6..7827408 100644
+--- a/lib/jxl/test_memory_manager.cc
++++ b/lib/jxl/test_memory_manager.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/test_memory_manager.h b/lib/jxl/test_memory_manager.h
+index 2a1ec6a..023ef2e 100644
+--- a/lib/jxl/test_memory_manager.h
++++ b/lib/jxl/test_memory_manager.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/test_utils.cc b/lib/jxl/test_utils.cc
+index b45c69c..2189442 100644
+--- a/lib/jxl/test_utils.cc
++++ b/lib/jxl/test_utils.cc
+@@ -8,4 +8,4 @@
+-#include <jxl/cms.h>
+-#include <jxl/cms_interface.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/cms.h"
++#include "lib/include/jxl/cms_interface.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/jxl/test_utils.h b/lib/jxl/test_utils.h
+index a8d3312..876b593 100644
+--- a/lib/jxl/test_utils.h
++++ b/lib/jxl/test_utils.h
+@@ -13,3 +13,3 @@
+-#include <jxl/codestream_header.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/thread_parallel_runner_cxx.h>
++#include "lib/include/jxl/codestream_header.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/thread_parallel_runner_cxx.h"
+diff --git a/lib/jxl/tf_gbench.cc b/lib/jxl/tf_gbench.cc
+index 6cfd373..f06278f 100644
+--- a/lib/jxl/tf_gbench.cc
++++ b/lib/jxl/tf_gbench.cc
+@@ -11,2 +11,2 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/toc.cc b/lib/jxl/toc.cc
+index 62b987f..26fb38b 100644
+--- a/lib/jxl/toc.cc
++++ b/lib/jxl/toc.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/toc.h b/lib/jxl/toc.h
+index bbc0549..c207aa9 100644
+--- a/lib/jxl/toc.h
++++ b/lib/jxl/toc.h
+@@ -9 +9 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/toc_test.cc b/lib/jxl/toc_test.cc
+index 0494dc4..b56070e 100644
+--- a/lib/jxl/toc_test.cc
++++ b/lib/jxl/toc_test.cc
+@@ -8 +8 @@
+-#include <jxl/memory_manager.h>
++#include "lib/include/jxl/memory_manager.h"
+diff --git a/lib/jxl/transpose-inl.h b/lib/jxl/transpose-inl.h
+index efe7d90..5d657c4 100644
+--- a/lib/jxl/transpose-inl.h
++++ b/lib/jxl/transpose-inl.h
+@@ -17 +17 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/xorshift128plus-inl.h b/lib/jxl/xorshift128plus-inl.h
+index f796765..241c24f 100644
+--- a/lib/jxl/xorshift128plus-inl.h
++++ b/lib/jxl/xorshift128plus-inl.h
+@@ -17 +17 @@
+-#include <hwy/highway.h>
++#include "third_party/highway/hwy/highway.h"
+diff --git a/lib/jxl/xorshift128plus_test.cc b/lib/jxl/xorshift128plus_test.cc
+index 4facf35..32e0528 100644
+--- a/lib/jxl/xorshift128plus_test.cc
++++ b/lib/jxl/xorshift128plus_test.cc
+@@ -13,3 +13,3 @@
+-#include <hwy/foreach_target.h>
+-#include <hwy/highway.h>
+-#include <hwy/tests/hwy_gtest.h>
++#include "third_party/highway/hwy/foreach_target.h"
++#include "third_party/highway/hwy/highway.h"
++#include "third_party/highway/hwy/tests/hwy_gtest.h"
+diff --git a/lib/threads/resizable_parallel_runner.cc b/lib/threads/resizable_parallel_runner.cc
+index 238ccbf..19440cc 100644
+--- a/lib/threads/resizable_parallel_runner.cc
++++ b/lib/threads/resizable_parallel_runner.cc
+@@ -6,4 +6,4 @@
+-#include <jxl/jxl_threads_export.h>
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
+-#include <jxl/resizable_parallel_runner.h>
++#include "lib/include/jxl/jxl_threads_export.h"
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
++#include "lib/include/jxl/resizable_parallel_runner.h"
+diff --git a/lib/threads/thread_parallel_runner.cc b/lib/threads/thread_parallel_runner.cc
+index 558c9db..9b0428c 100644
+--- a/lib/threads/thread_parallel_runner.cc
++++ b/lib/threads/thread_parallel_runner.cc
+@@ -6,3 +6,3 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
+-#include <jxl/thread_parallel_runner.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
++#include "lib/include/jxl/thread_parallel_runner.h"
+diff --git a/lib/threads/thread_parallel_runner_internal.cc b/lib/threads/thread_parallel_runner_internal.cc
+index 47b9e14..f447195 100644
+--- a/lib/threads/thread_parallel_runner_internal.cc
++++ b/lib/threads/thread_parallel_runner_internal.cc
+@@ -8,2 +8,2 @@
+-#include <jxl/parallel_runner.h>
+-#include <jxl/types.h>
++#include "lib/include/jxl/parallel_runner.h"
++#include "lib/include/jxl/types.h"
+diff --git a/lib/threads/thread_parallel_runner_internal.h b/lib/threads/thread_parallel_runner_internal.h
+index a26d481..dc9983e 100644
+--- a/lib/threads/thread_parallel_runner_internal.h
++++ b/lib/threads/thread_parallel_runner_internal.h
+@@ -35,2 +35,2 @@
+-#include <jxl/memory_manager.h>
+-#include <jxl/parallel_runner.h>
++#include "lib/include/jxl/memory_manager.h"
++#include "lib/include/jxl/parallel_runner.h"
