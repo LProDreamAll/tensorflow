@@ -650,6 +650,18 @@ CollectiveDeviceList ExpandPartitionGroupListAcrossReplicas(
     IotaReplicaGroupList partition_group_list, int64_t num_replicas,
     int64_t num_partitions);
 
+std::vector<std::vector<int64_t>> ExpandDeviceGroups(
+    const xla::hlo_sharding_util::DeviceGroupTileAssignment& device_groups,
+    const std::vector<std::vector<int64_t>>& partition_subgroups);
+
+std::optional<IotaReplicaGroupList> ExpandDeviceGroupsWithIota(
+    const xla::hlo_sharding_util::DeviceGroupTileAssignment& device_groups,
+    const IotaReplicaGroupList& partition_group_list);
+
+std::optional<IotaReplicaGroupList> ExpandDeviceGroupsWithMeshAxes(
+    const xla::hlo_sharding_util::DeviceGroupTileAssignment& device_groups,
+    MeshAxesReplicaGroupList* partition_group_list);
+
 namespace detail {
 
 // Check if a type is SpmdPartitioningVisitor* type.

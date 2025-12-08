@@ -16,19 +16,26 @@ limitations under the License.
 #include "xla/service/spmd/spmd_partitioner_util.h"
 
 #include <cstdint>
+#include <memory>
 #include <optional>
 #include <vector>
 
 #include <gmock/gmock.h>
 #include <gtest/gtest.h>
+#include "xla/array.h"
+#include "xla/array2d.h"
 #include "xla/hlo/ir/hlo_sharding.h"
 #include "xla/hlo/ir/mesh_and_axis.h"
 #include "xla/hlo/ir/named_sharding.h"
 #include "xla/hlo/ir/replica_group.h"
 #include "xla/hlo/ir/tile_assignment.h"
+#include "xla/hlo/utils/hlo_sharding_util.h"
 
 namespace xla {
 namespace spmd {
+
+using ::xla::hlo_sharding_util::DeviceGroupTileAssignment;
+
 namespace {
 
 TEST(SPMDPartitionerUtilTest, PartialReplicateReshardCompatibleSharding1) {
@@ -205,6 +212,55 @@ TEST(SPMDPartitionerUtilTest, GetMeshAxesPartitionGroupsForReplication) {
   EXPECT_EQ(v3_group_list->num_replica_groups(), 4);
   EXPECT_EQ(v3_group_list->num_devices_per_group(), 2);
   EXPECT_EQ(v3_group_list->ToString(), "@mesh<Q=2,K=2,V=2> {K}");
+}
+
+TEST(SPMDPartitionerUtilTest, ExpandDeviceGroups) {
+  DeviceGroupTileAssignment device_groups = DeviceGroupTileAssignment(
+      /*num_groups=*/2, /*num_devices_per_group=*/4);
+
+  // For empty partition subgroups just return the flattened device groups.
+  EXPECT_EQ(ExpandDeviceGroups(device_groups, {}),
+            std::vector<std::vector<int64_t>>({{0, 1, 2, 3}, {4, 5, 6, 7}}));
+
+  // For non-empty partition subgroups, expand the device groups.
+  EXPECT_EQ(
+      ExpandDeviceGroups(device_groups, {{0, 2}, {1, 3}}),
+      std::vector<std::vector<int64_t>>({{0, 2}, {1, 3}, {4, 6}, {5, 7}}));
+}
+
+TEST(SPMDPartitionerUtilTest, ExpandDeviceGroupsWithIota) {
+  DeviceGroupTileAssignment device_groups = DeviceGroupTileAssignment(
+      TileAssignment(IotaTileAssignment::Create({2, 4}, {8}, {0})));
+  IotaReplicaGroupList iota_replica_group_list =
+      IotaReplicaGroupList(2, 2, {2, 2}, {1, 0});
+
+  // Expands the device groups to iota replica group list.
+  std::optional<IotaReplicaGroupList> expanded_groups =
+      ExpandDeviceGroupsWithIota(device_groups, iota_replica_group_list);
+  EXPECT_TRUE(expanded_groups.has_value());
+  EXPECT_EQ(expanded_groups, IotaReplicaGroupList(4, 2, {2, 2, 2}, {0, 2, 1}));
+
+  // Expect that non-iota cases is not handled.
+  Array2D<int64_t> array({{3, 1, 6, 7}, {0, 2, 4, 5}});
+  DeviceGroupTileAssignment device_groups_non_iota = DeviceGroupTileAssignment(
+      TileAssignment(std::make_shared<Array<int64_t>>(array)));
+  expanded_groups = ExpandDeviceGroupsWithIota(device_groups_non_iota,
+                                               iota_replica_group_list);
+  EXPECT_FALSE(expanded_groups.has_value());
+}
+
+TEST(SPMDPartitionerUtilTest, ExpandDeviceGroupsWithMeshAxes) {
+  DeviceGroupTileAssignment device_groups = DeviceGroupTileAssignment(
+      TileAssignment(IotaTileAssignment::Create({2, 4}, {8}, {0})));
+  Mesh mesh_xy({2, 2}, {"x", "y"});
+  MeshAxesReplicaGroupList mesh_axes_replica_group_list(mesh_xy, {AxisRef(0)});
+  // Expands the device groups to to a V2 iota replica group list from the V3
+  // partition group list.
+  std::optional<IotaReplicaGroupList> expanded_groups =
+      ExpandDeviceGroupsWithMeshAxes(device_groups,
+                                     &mesh_axes_replica_group_list);
+  EXPECT_TRUE(expanded_groups.has_value());
+  EXPECT_EQ(expanded_groups, IotaReplicaGroupList(4, 2, {2, 2, 2}, {0, 2, 1}));
 }
 
 TEST(SPMDPartitionerUtilTest, ReturnNulloptForEmptyReplicationDims) {

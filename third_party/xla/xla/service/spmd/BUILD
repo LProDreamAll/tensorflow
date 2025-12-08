@@ -424,10 +424,13 @@ xla_cc_test(
     srcs = ["spmd_partitioner_util_test.cc"],
     deps = [
         ":spmd_partitioner",
+        "//xla:array",
+        "//xla:array2d",
         "//xla/hlo/ir:hlo",
         "//xla/hlo/ir:mesh_and_axis",
         "//xla/hlo/ir:named_sharding",
         "//xla/hlo/ir:tile_assignment",
+        "//xla/hlo/utils:hlo_sharding_util",
         "@com_google_googletest//:gtest_main",
     ],
 )

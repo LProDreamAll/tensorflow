@@ -459,83 +459,6 @@ bool IsIota(const Array<int64_t>& x) {
   return true;
 }
 
-// Expand the device groups, making each device group follow the format of the
-// partition group.
-std::vector<std::vector<int64_t>> ExpandDeviceGroups(
-    const DeviceGroupTileAssignment& device_groups,
-    const std::vector<std::vector<int64_t>>& partition_subgroups) {
-  // Example: Given device groups of {{0,1,2,3},{4,5,6,7}} and partition
-  // subgroups of {{0,2}, {1,3}} returns device groups of {{0,2}, {1,3}, {4,6},
-  // {5,7}}
-  if (partition_subgroups.empty()) {
-    return device_groups.flattened_device_groups();
-  }
-  std::vector<std::vector<int64_t>> result(partition_subgroups.size() *
-                                           device_groups.num_groups());
-  for (int64_t g = 0; g < device_groups.num_groups(); ++g) {
-    for (int64_t i = 0; i < partition_subgroups.size(); ++i) {
-      result[g * partition_subgroups.size() + i].resize(
-          partition_subgroups[i].size());
-      for (int64_t j = 0; j < partition_subgroups[i].size(); ++j) {
-        result[g * partition_subgroups.size() + i][j] =
-            device_groups(g, partition_subgroups[i][j]);
-      }
-    }
-  }
-  return result;
-}
-
-// Expand the device groups, making each device group follow the format of the
-// iota partition group list.
-std::optional<IotaReplicaGroupList> ExpandDeviceGroupsWithIota(
-    const DeviceGroupTileAssignment& device_groups,
-    const IotaReplicaGroupList& partition_group_list) {
-  // Example: Given device groups of devices=[2,4]<=[8] and partition
-  // group list of devices=[2,2]<=[2,2]T(1,0) returns device groups of
-  // devices=[4,2]<=[2,2,2]T(0,2,1).
-
-  // If device groups are not in iota format, we cannot expand the device
-  // groups into an iota format.
-  if (!device_groups.has_iota()) {
-    return std::nullopt;
-  }
-  CHECK(partition_group_list.num_replica_groups() *
-            partition_group_list.num_devices_per_group() ==
-        device_groups.num_devices_per_group());
-  int64_t final_num_replica_groups =
-      partition_group_list.num_replica_groups() * device_groups.num_groups();
-  int64_t final_num_devices_per_group =
-      partition_group_list.num_devices_per_group();
-  // 1. Split the 2nd dimension of device groups to match dimensions of
-  // partition group list.
-  // 2. Apply transpose to the split dimensions matching the partition group
-  // list transpose perm.
-  std::vector<int64_t> reshape_dims;
-  reshape_dims.reserve(1 + partition_group_list.reshape_dims().size());
-  reshape_dims.push_back(device_groups.num_groups());
-  absl::c_copy(partition_group_list.reshape_dims(),
-               std::back_inserter(reshape_dims));
-
-  std::vector<int> transpose_perm;
-  transpose_perm.reserve(1 + partition_group_list.transpose_perm().size());
-  transpose_perm.push_back(0);
-  for (int dim : partition_group_list.transpose_perm()) {
-    transpose_perm.push_back(dim + 1);
-  }
-
-  TileAssignment processed_device_groups =
-      device_groups.Reshape(reshape_dims).Transpose(transpose_perm);
-  // If after transpose we don't have an iota, then we can't expand the device
-  // groups with iota.
-  if (!processed_device_groups.iota().has_value()) {
-    return std::nullopt;
-  }
-  return IotaReplicaGroupList(final_num_replica_groups,
-                              final_num_devices_per_group,
-                              processed_device_groups.iota()->reshape_dims(),
-                              processed_device_groups.iota()->transpose_perm());
-}
-
 SPMDCollectiveOpsCreator GetPerGroupCollectiveOpsCreator(
     const SPMDCollectiveOpsCreator& creator,
     const DeviceGroupTileAssignment& device_groups) {
@@ -682,6 +605,91 @@ SPMDCollectiveOpsCreator GetPerGroupCollectiveOpsCreator(
 }
 
 }  // namespace
+
+// Expand the device groups, making each device group follow the format of the
+// partition group.
+std::vector<std::vector<int64_t>> ExpandDeviceGroups(
+    const DeviceGroupTileAssignment& device_groups,
+    const std::vector<std::vector<int64_t>>& partition_subgroups) {
+  // Example: Given device groups of {{0,1,2,3},{4,5,6,7}} and partition
+  // subgroups of {{0,2}, {1,3}} returns device groups of {{0,2}, {1,3}, {4,6},
+  // {5,7}}
+  if (partition_subgroups.empty()) {
+    return device_groups.flattened_device_groups();
+  }
+  std::vector<std::vector<int64_t>> result(partition_subgroups.size() *
+                                           device_groups.num_groups());
+  for (int64_t g = 0; g < device_groups.num_groups(); ++g) {
+    for (int64_t i = 0; i < partition_subgroups.size(); ++i) {
+      result[g * partition_subgroups.size() + i].resize(
+          partition_subgroups[i].size());
+      for (int64_t j = 0; j < partition_subgroups[i].size(); ++j) {
+        result[g * partition_subgroups.size() + i][j] =
+            device_groups(g, partition_subgroups[i][j]);
+      }
+    }
+  }
+  return result;
+}
+
+// Expand the device groups, making each device group follow the format of the
+// iota partition group list.
+std::optional<IotaReplicaGroupList> ExpandDeviceGroupsWithIota(
+    const DeviceGroupTileAssignment& device_groups,
+    const IotaReplicaGroupList& partition_group_list) {
+  // Example: Given device groups of devices=[2,4]<=[8] and partition
+  // group list of devices=[2,2]<=[2,2]T(1,0) returns device groups of
+  // devices=[4,2]<=[2,2,2]T(0,2,1).
+
+  // If device groups are not in iota format, we cannot expand the device
+  // groups into an iota format.
+  if (!device_groups.has_iota()) {
+    return std::nullopt;
+  }
+  CHECK(partition_group_list.num_replica_groups() *
+            partition_group_list.num_devices_per_group() ==
+        device_groups.num_devices_per_group());
+  int64_t final_num_replica_groups =
+      partition_group_list.num_replica_groups() * device_groups.num_groups();
+  int64_t final_num_devices_per_group =
+      partition_group_list.num_devices_per_group();
+  // 1. Split the 2nd dimension of device groups to match dimensions of
+  // partition group list.
+  // 2. Apply transpose to the split dimensions matching the partition group
+  // list transpose perm.
+  std::vector<int64_t> reshape_dims;
+  reshape_dims.reserve(1 + partition_group_list.reshape_dims().size());
+  reshape_dims.push_back(device_groups.num_groups());
+  absl::c_copy(partition_group_list.reshape_dims(),
+               std::back_inserter(reshape_dims));
+
+  std::vector<int> transpose_perm;
+  transpose_perm.reserve(1 + partition_group_list.transpose_perm().size());
+  transpose_perm.push_back(0);
+  for (int dim : partition_group_list.transpose_perm()) {
+    transpose_perm.push_back(dim + 1);
+  }
+
+  TileAssignment processed_device_groups =
+      device_groups.Reshape(reshape_dims).Transpose(transpose_perm);
+  // If after transpose we don't have an iota, then we can't expand the device
+  // groups with iota.
+  if (!processed_device_groups.iota().has_value()) {
+    return std::nullopt;
+  }
+  return IotaReplicaGroupList(final_num_replica_groups,
+                              final_num_devices_per_group,
+                              processed_device_groups.iota()->reshape_dims(),
+                              processed_device_groups.iota()->transpose_perm());
+}
+
+// Expand the device groups, given a mesh-axes partition group list.
+std::optional<IotaReplicaGroupList> ExpandDeviceGroupsWithMeshAxes(
+    const DeviceGroupTileAssignment& device_groups,
+    MeshAxesReplicaGroupList* partition_group_list) {
+  return ExpandDeviceGroupsWithIota(
+      device_groups, partition_group_list->ToIotaReplicaGroupList());
+}
 
 std::optional<HloSharding> PartialReplicateReshardCompatibleSharding(
     const HloSharding& partial_sharding, const HloSharding& target_sharding) {
