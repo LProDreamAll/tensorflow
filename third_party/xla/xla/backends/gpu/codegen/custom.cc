@@ -1289,9 +1289,8 @@ absl::StatusOr<FusionEmissionResult> EmitCollective(
              "collective";
       seq.emplace_back(std::make_unique<DeviceToDeviceCopyThunk>(
           thunk_info,
-          /*source_buffer=*/src.value(),
-          /*destination_buffer=*/dst.value(),
-          /*mem_size=*/ShapeUtil::ByteSizeOf(shape)));
+          /*source_buffer=*/ShapedSlice{src.value(), shape},
+          /*destination_buffer=*/ShapedSlice{dst.value(), shape}));
     }
   } else if (implementable_status.ok()) {
     std::vector<CollectiveThunk::Buffer> buffers;
